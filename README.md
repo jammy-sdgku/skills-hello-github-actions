@@ -39,6 +39,8 @@ If the exercise isn't ready in 20 seconds, please check the [Actions](../../acti
 
 - Check to see if a job is running. Sometimes it simply takes a bit longer.
 
+- If no exercise issue was created and no Step 0 run is in progress, open **Step 0** in the Actions tab and select **Run workflow** on the `main` branch. Wait for it to finish before starting the exercise. Do not run it again if an exercise issue already exists.
+
 - If the page shows a failed job, please submit an issue. Nice, you found a bug! 🐛
 
 </details>
