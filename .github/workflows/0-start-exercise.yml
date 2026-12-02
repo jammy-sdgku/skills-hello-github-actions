@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -16,6 +17,7 @@ env:
 jobs:
   start_exercise:
     name: Start Exercise
+    if: github.ref == 'refs/heads/main'
     uses: skills/exercise-toolkit/.github/workflows/start-exercise.yml@v0.8.1
     with:
       exercise-title: "Hello GitHub Actions"

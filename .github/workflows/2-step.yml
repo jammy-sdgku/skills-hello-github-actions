@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - welcome-workflow
+    paths:
+      - ".github/workflows/welcome.yml"
 
 permissions:
   contents: write
